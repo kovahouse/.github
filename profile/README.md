@@ -1,18 +1,27 @@
 <p align="center">
-  <img src="icon.png" width="120" alt="Devcore">
+  <img src="icon.png" width="120" alt="KOVA">
 </p>
 
-<h1 align="center">Devcore</h1>
+<h1 align="center">KOVA</h1>
 
-<p align="center">Software e produtos digitais. Interfaces simples, código bem cuidado.</p>
+<p align="center">Produto digital é patrimônio. A gente constrói, dá marca e faz vender.</p>
 
-## Como trabalhamos
+## O que fazemos
 
-- A interface vem primeiro: cada tela mostra o que o sistema precisa entregar.
-- Toda mudança passa por pull request e revisão.
-- Commits no padrão Conventional Commits.
-- Nada de segredo ou dado pessoal em repositório.
+**Development.** Sistemas, sites e aplicativos.
 
-## Stack
+**Branding.** Nome, identidade e a forma de se apresentar.
 
-TypeScript, Bun, Next.js, ElysiaJS, PostgreSQL, Drizzle e Tailwind CSS.
+**Marketing e growth.** Fazer o produto chegar em quem compra, e crescer depois disso.
+
+Tudo com o mesmo time, da ideia ao ar.
+
+## Fala com a gente
+
+[kova.house](https://kova.house)
+
+```js
+const mission = () => {
+  return business.elevate(technology);
+};
+```
